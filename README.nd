@@ -1,0 +1,110 @@
+# 📌 Cadastro de Usuários — Projeto MVC (Java + Spring)
+
+![Java](https://img.shields.io/badge/Java-17+-red?style=for-the-badge\&logo=openjdk)
+![Spring](https://img.shields.io/badge/Spring_Boot-3.x-brightgreen?style=for-the-badge\&logo=springboot)
+![Gradle](https://img.shields.io/badge/Gradle-Build_Tool-02303A?style=for-the-badge\&logo=gradle)
+![MVC](https://img.shields.io/badge/Architecture-MVC-blueviolet?style=for-the-badge)
+![License](https://img.shields.io/badge/License-Free-lightgrey?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge)
+
+Projeto desenvolvido para estudo e prática da arquitetura **MVC** utilizando **Java**, **Spring Boot** e **Gradle**.
+O sistema permite realizar operações básicas de cadastro de usuários, mantendo uma estrutura limpa, organizada e fácil de evoluir.
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+* **Java**
+* **Spring Boot**
+* **Spring Web**
+* **Spring Data JPA**
+* **H2 Database**
+* **Gradle**
+* **MVC (Model-View-Controller)**
+
+---
+
+## 📂 Estrutura do Projeto
+
+```
+src/
+ └── main/
+      ├── java/
+      │    └── com.Rafajames.cadastro_usuario/
+      │          ├── controller/
+      │          ├── business/
+      │          ├── infrastructure/
+      │          │      ├── entities/
+      │          │      └── repository/
+      │          └── CadastroUsuarioApplication.java
+      └── resources/
+           ├── application.properties
+           └── static/templates/
+```
+
+---
+
+## 🛠️ Como Rodar o Projeto
+
+### ✔️ Pré-requisitos
+
+* Java 17+
+* Gradle (ou usar o wrapper)
+* Ambiente de desenvolvimento (VS Code / IntelliJ)
+
+### ✔️ Executar
+
+```bash
+./gradlew bootRun
+```
+
+Ou no Windows:
+
+```bash
+gradlew.bat bootRun
+```
+
+Aplicação disponível em:
+
+👉 [http://localhost:8081](http://localhost:8081)
+
+---
+
+## 📌 Endpoints (exemplo)
+
+| Método | Rota             | Descrição               |
+| ------ | ---------------- | ----------------------- |
+| GET    | `/usuarios`      | Lista todos os usuários |
+| POST   | `/usuarios`      | Cadastra um usuário     |
+| PUT    | `/usuarios/{id}` | Atualiza um usuário     |
+| DELETE | `/usuarios/{id}` | Remove um usuário       |
+
+---
+
+## 🧪 Banco H2
+
+Após iniciar a aplicação, acesse:
+
+👉 **[http://localhost:8081/h2-console](http://localhost:8080/h2-console)**
+
+---
+
+## 🎯 Objetivo do Projeto
+
+* Estudar arquitetura MVC
+* Evoluir em Java + Spring
+* Criar base para projetos mais robustos
+* Praticar camadas e padrões de organização
+
+---
+
+## 📜 Licença
+
+Este projeto é livre para estudo, modificação e uso pessoal.
+
+---
+
+## 🙌 Autor
+
+**Jamerson / Rafajames**
+🔗 [https://github.com/Rafajames](https://github.com/Rafajames)
